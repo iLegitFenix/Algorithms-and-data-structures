@@ -43,7 +43,9 @@ class BinaryTree:
         return current
 
     def second_max(self):
-        if self.root is None:
+        if self.root is None or (
+            self.root.left is None and self.root.right is None
+        ):
             return None
 
         current = self.root
