@@ -34,7 +34,7 @@ class BinaryTree:
                 return node
         return node
 
-    def contains(self, x):
+    def morethan(self, x):
         result = -1
         current = self.root
         while current is not None:
@@ -57,5 +57,5 @@ for _ in range(n):
         btree.append((int(command[1]) + prev) % (10 ** 9))
         prev = 0
     else:
-        prev = btree.contains(int(command[1]))
+        prev = btree.morethan(int(command[1]))
         print(prev)
