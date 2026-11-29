@@ -32,16 +32,16 @@ class BinaryTree:
 
         return node
 
-    def edges(self):
-        return self._edges(self.root)
+    def ways(self):
+        return self._ways(self.root)
 
-    def _edges(self, node):
+    def _ways(self, node):
         if node is None:
             return 
-        self._edges(node.left)
+        self._ways(node.left)
         if node.left and node.right:
             print(node.data)
-        self._edges(node.right)
+        self._ways(node.right)
 
 
 btree = BinaryTree()
@@ -51,4 +51,4 @@ for el in lst:
     if el != 0:
         btree.append(el)
 
-btree.edges()
+btree.ways()
