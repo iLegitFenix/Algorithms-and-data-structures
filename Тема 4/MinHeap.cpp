@@ -31,8 +31,10 @@ class MinHeap
 				int j = heap[right] < heap[left] ? right : left;
 				if (heap[j] < heap[i]) {
 					swap(heap[j], heap[i]);
-				}
-				i = j;
+					i = j;
+				} else {
+					break;
+					{
 			}
 		}
 	public:
