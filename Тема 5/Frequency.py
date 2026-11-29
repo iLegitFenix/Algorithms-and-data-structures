@@ -35,7 +35,7 @@ class BinaryTree:
 
         return node
 
-    def increse(self):
+    def increase(self):
         if self.root is None:
             return str(None)
         return self._increase(self.root)
@@ -55,4 +55,4 @@ for el in lst:
     if el != 0:
         btree.append(el)
 
-btree.increse()
+btree.increase()
