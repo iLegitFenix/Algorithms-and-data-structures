@@ -7,13 +7,14 @@ class Node:
 class BinaryTree:
     def __init__(self):
         self.root = None
-        self.size = 1
+        self.size = 0
 
     def append(self, key):
         self.root = self._append(self.root, key)
 
     def _append(self, node, x):
         if node is None:
+            self.size += 1
             return Node(x)
         
         current = node
