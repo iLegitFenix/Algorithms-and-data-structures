@@ -46,10 +46,10 @@ class BinaryTree:
 
         return node
 
-    def balanced(self):
-        return self._balanced(self.root)
+    def balance(self):
+        return self._balance(self.root)
 
-    def _balanced(self, node):
+    def _balance(self, node):
         if node is None:
             return True
 
@@ -66,7 +66,7 @@ class BinaryTree:
         if abs(hright - hleft) > 1:
             return False
 
-        return self._balanced(node.left) and self._balanced(node.right)
+        return self._balance(node.left) and self._balance(node.right)
 
 
 btree = BinaryTree()
@@ -76,7 +76,7 @@ for el in lst:
     if el != 0:
         btree.append(el)
 
-if btree.balanced():
+if btree.balance():
     print('YES')
 else:
     print('NO')
