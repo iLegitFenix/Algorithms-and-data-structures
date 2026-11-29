@@ -36,28 +36,6 @@ class BinaryTree:
                 return node
 
         return node
-
-    def find_min(self):
-        if self.root is None:
-            return str(None)
-        return self._find_min(self.root)
-
-    def _find_min(self, node):
-        current = node
-        while current.left is not None:
-            current = current.left
-        return current
-
-    def find_max(self):
-        if self.root is None:
-            return str(None)
-        return self._find_max(self.root)
-
-    def _find_max(self, node):
-        current = node
-        while current.right is not None:
-            current = current.right
-        return current
     
 
 btree = BinaryTree()
