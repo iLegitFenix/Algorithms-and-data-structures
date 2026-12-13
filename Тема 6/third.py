@@ -1,6 +1,9 @@
 n, m = map(int, input().split())
 
-matrix = [[False if i != j else True for j in range(n)] for i in range(n)]
+matrix = [[False] * n for _ in range(n)]
+for i in range(n):
+    matrix[i][i] = True
+
 for _ in range(m):
     v, u = map(int, input().split())
 
