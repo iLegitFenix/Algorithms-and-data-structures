@@ -12,7 +12,7 @@ for _ in range(n):
     graph.append(list(map(int, input().split())))
 
 pred = [-1] * n
-for i in range(n):
+for _ in range(n):
     min_dist = float('inf')
     min_ind = -1
     for i in range(n):
